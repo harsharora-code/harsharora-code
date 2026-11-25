@@ -11,7 +11,7 @@ I'm Full-Stack Developer..
 ### Tech Stack
 
 Languages: 
-<code>C++</code>  <code>Java</code>  <code>Javascript</code>  <code>typescript</code> <code>Rust</code>
+<code>C++</code>  <code>Java</code>  <code>Go</code>  <code>Javascript</code>  <code>typescript</code> <code>Rust</code>
 
 Frontend & Backend:
 <code>React.js</code> <code>Next.js</code> <code>Express.js</code> <code>REST APIs</code> <code>Node.js</code> <code>Bun</code>
