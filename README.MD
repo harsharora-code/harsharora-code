@@ -6,7 +6,7 @@ sudo rm -rf / # run if you dare
 </p>
 
 ## Hello, Harsh Arora here
-I'm Full-Stack Developer..
+I'm Full-Stack Engineer..
 
 ### Tech Stack
 
